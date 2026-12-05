@@ -1,5 +1,6 @@
 # Environment and secrets
 .env
+.env.txt
 
 # Conversation history
 .ask_history.json
@@ -33,3 +34,5 @@ env/
 # OS
 .DS_Store
 Thumbs.db
+
+.env.txt
