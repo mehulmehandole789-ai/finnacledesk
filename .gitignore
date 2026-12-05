@@ -1,6 +1,5 @@
 # Environment and secrets
 .env
-.env.txt
 
 # Conversation history
 .ask_history.json
@@ -24,6 +23,11 @@ env/
 # UV cache
 .uv/
 
+# ChromaDB index (Module 2)
+chroma_data/
+chroma.sqlite3
+*.parquet
+
 # IDE
 .vscode/
 .idea/
@@ -34,5 +38,3 @@ env/
 # OS
 .DS_Store
 Thumbs.db
-
-.env.txt
