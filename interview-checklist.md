@@ -35,11 +35,11 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.user interacts with the interface then interface requests to MCP and then MCP approves the requests and then responses to the user.
-2.we checks it from the handbook and verify it from handbook so if it matches then its correct.
-3.he agent cannot access another employee's claims or approve claims itself. The claims tool takes no employee-ID input and identifies the employee through system metadata. We also enforce refusal checks before AI calls, a four-call limit, and manager approval for claim decisions.
-4.the system retries the API call three times with increasing wait times. If all attempts fail, it displays an apology message. It also checks whether the Wi-Fi connection is working.
-5.only synthetic or made-up employee and expense data is used. API keys are stored in .env. The employee identity comes from trusted system metadata, never from the user's message.
-6.sorting,vectors,list,filtering.
-7.it may require two or three AI calls because the agent needs to understand the question, use tools, and generate the final answer. Exact cost and latency are available in the evaluation report.
-8.i built the project module by module using Kiro, implemented its core features and safety checks, and used Git for version control and documentation.
+1.our project has a chat page, server, handle(), ai agent and tools. each part has a different job, which makes the project easier to manage, test and update.
+2.the system searches the finance handbook and gives the related rule id. our code checks whether the rule id actually exists and removes fake references. we also use evaluation tests to check accuracy.
+3.the agent cannot access another employee's claims or approve expenses on its own. the claims tool gets the employee id from system metadata, not from the ai. python checks the claim, and anything uncertain goes to the manager for approval.
+4.the system tries three times with increasing waiting periods. if it still fails, it shows an apology message. we also have a wi-fi connectivity check.
+5.we use only dummy employee and expense data, not real financial information. api keys are stored in the .env file. the employee's identity comes from system metadata, not the user's message.
+6.sorting,vectors,list,filtering,sets.
+7.the cost depends on the number of tokens used. langsmith helps us track token usage, cost and response time. module 3b needs multiple ai calls to understand the question, use tools and generate the final answer.
+8.i built the project module by module using kiro as an ai coding assistant. i worked on handbook search, claims management, agent integration and safety checks. i also used git to manage different versions and reviewed kiro's suggestions before accepting them.
