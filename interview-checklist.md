@@ -35,11 +35,11 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
+1.user interacts with the interface then interface requests to MCP and then MCP approves the requests and then responses to the user.
+2.we checks it from the handbook and verify it from handbook so if it matches then its correct.
+3.he agent cannot access another employee's claims or approve claims itself. The claims tool takes no employee-ID input and identifies the employee through system metadata. We also enforce refusal checks before AI calls, a four-call limit, and manager approval for claim decisions.
+4.the system retries the API call three times with increasing wait times. If all attempts fail, it displays an apology message. It also checks whether the Wi-Fi connection is working.
+5.only synthetic or made-up employee and expense data is used. API keys are stored in .env. The employee identity comes from trusted system metadata, never from the user's message.
+6.sorting,vectors,list,filtering.
+7.it may require two or three AI calls because the agent needs to understand the question, use tools, and generate the final answer. Exact cost and latency are available in the evaluation report.
+8.i built the project module by module using Kiro, implemented its core features and safety checks, and used Git for version control and documentation.
