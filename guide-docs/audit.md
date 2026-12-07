@@ -113,3 +113,8 @@ Follow the classroom G.U.I.D.E. workflow in `.kiro/steering/`. Before you write 
 **Files changed:** `evals/scenarios.yaml` only (two case definitions added)
 
 **Commit ready:** Preparing to stage and commit changes.
+
+## README.md creation, 2026-12-07T14:59:04Z
+**Student said:** "i want you to create a professional and detailed `README.md` file for my FinnacleDesk project... inspect the complete project structure, source code, configuration files, tests, and documentation for all seven modules..."
+**Done:** Created comprehensive 56KB README.md with system architecture, module-by-module documentation, security features, and student contributions section.
+**Decision:** README.md complete, ready for final commit.
