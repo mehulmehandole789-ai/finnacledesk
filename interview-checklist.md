@@ -35,11 +35,11 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.our project has a chat page, server, handle(), ai agent and tools. each part has a different job, which makes the project easier to manage, test and update.
-2.the system searches the finance handbook and gives the related rule id. our code checks whether the rule id actually exists and removes fake references. we also use evaluation tests to check accuracy.
-3.the agent cannot access another employee's claims or approve expenses on its own. the claims tool gets the employee id from system metadata, not from the ai. python checks the claim, and anything uncertain goes to the manager for approval.
-4.the system tries three times with increasing waiting periods. if it still fails, it shows an apology message. we also have a wi-fi connectivity check.
-5.we use only dummy employee and expense data, not real financial information. api keys are stored in the .env file. the employee's identity comes from system metadata, not the user's message.
-6.sorting,vectors,list,filtering,sets.
-7.the cost depends on the number of tokens used. langsmith helps us track token usage, cost and response time. module 3b needs multiple ai calls to understand the question, use tools and generate the final answer.
-8.i built the project module by module using kiro as an ai coding assistant. i worked on handbook search, claims management, agent integration and safety checks. i also used git to manage different versions and reviewed kiro's suggestions before accepting them.
+1.we have a chat page, backend, handle() function, ai agent and tools. each part handles a different task, which makes the project easier to understand, manage and debug.
+2.we don't blindly trust the ai. it uses actual company rules to answer questions, includes the rule id as proof, and our code removes any fake rule ids. we also test its answers using evaluations.
+3.the agent cannot approve claims by itself or decide which employee is asking. these things are controlled through code. we also limit it to four tool calls, and claims that need extra approval are sent to the manager.
+4.if the api fails, we try again up to three times, with a longer wait each time. if it still doesn't work, we show an apology to the user instead of crashing the application.
+5.we only use dummy employee and financial data, so no real personal or company information is exposed. our api keys are kept in .env, and the employee identity is taken from the application itself.
+6.we use vector search to find relevant company rules and metadata filtering to get more accurate results. we also use hmac-sha256 to secure approval links and a guarded sql update to make sure only the first manager decision is accepted.
+7.we use langsmith to track how many tokens are used, how long responses take and how much each call costs. module 3b sometimes needs two or three ai calls because the task involves multiple steps.
+8.i built the project module by module using kiro as my coding assistant. i used git tags to save each completed module and kept previous documentation in guide-history. i also checked the code, reviewed kiro's suggestions and ran tests to make sure everything worked.
