@@ -35,11 +35,11 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.we have a chat page, backend, handle() function, ai agent and tools. each part handles a different task, which makes the project easier to understand, manage and debug.
-2.we don't blindly trust the ai. it uses actual company rules to answer questions, includes the rule id as proof, and our code removes any fake rule ids. we also test its answers using evaluations.
-3.the agent cannot approve claims by itself or decide which employee is asking. these things are controlled through code. we also limit it to four tool calls, and claims that need extra approval are sent to the manager.
-4.if the api fails, we try again up to three times, with a longer wait each time. if it still doesn't work, we show an apology to the user instead of crashing the application.
-5.we only use dummy employee and financial data, so no real personal or company information is exposed. our api keys are kept in .env, and the employee identity is taken from the application itself.
-6.we use vector search to find relevant company rules and metadata filtering to get more accurate results. we also use hmac-sha256 to secure approval links and a guarded sql update to make sure only the first manager decision is accepted.
-7.we use langsmith to track how many tokens are used, how long responses take and how much each call costs. module 3b sometimes needs two or three ai calls because the task involves multiple steps.
-8.i built the project module by module using kiro as my coding assistant. i used git tags to save each completed module and kept previous documentation in guide-history. i also checked the code, reviewed kiro's suggestions and ran tests to make sure everything worked.
+1.our project has a chat page, backend, handle() function, ai agent and tools. each part has a specific role, which makes the system easier to manage and debug.
+2.we use company rules to support the answers. the system checks rule ids and removes any made-up references. we also use evals to test the ai's accuracy.
+3.the agent cannot approve claims on its own. we have permission checks, a four-call limit and manager approval for claims that need extra review.
+4.we retry the api call three times with increasing wait times. if it still fails, we show an error message instead of crashing.
+5.we use dummy employee and financial data. api keys are stored in .env, and employee identity comes from the application, not the chat message.
+6.we use vector search to find relevant rules, hmac-sha256 for secure approval links and sql updates to ensure only the first manager decision is accepted.
+7.we use langsmith to track token usage, api cost and response time. we also check cost and latency through our eval reports.
+8.i worked on the project step by step with the help of kiro. in module 5, i worked on secure manager approval links, and in module 6, i added two scenarios to test the ai's responses. i also tested my work and used git to keep track of all the changes.
